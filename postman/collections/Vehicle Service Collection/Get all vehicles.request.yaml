@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/vehicles"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/Get all vehicles.resources/examples
+tests:
+  - name: 'Status code is 200'
+    script: |-
+      pm.test("Status code is 200", function () {
+        pm.response.to.have.status(200);
+      });
+order: 5000
