@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Agent Mode Mock",
+  "slug": "vehicle-service",
+  "isPrivate": true,
+  "protocol": "http",
+  "port": 3002,
+  "mockSrc": "./agent-mode-mock.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  },
+  "id": "019f1efa-739a-76a9-82a2-14fb20c07457"
+}
